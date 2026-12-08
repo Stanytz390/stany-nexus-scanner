@@ -37,7 +37,7 @@ pkg install python git unzip -y
 Clone the public repository:
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/stany-nexus-scanner.git
+git clone https://github.com/Stanytz390/stany-nexus-scanner.git
 cd stany-nexus-scanner
 ```
 
