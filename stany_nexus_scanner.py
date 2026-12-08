@@ -70,7 +70,7 @@ def main():
             report = run_assessment(
                 args.domain,
                 ports=ports,
-                discover_subdomains=not args.no_subdomains,
+                discover_subdomains_enabled=not args.no_subdomains,
                 do_cve=not args.no_cve,
             )
 
