@@ -252,8 +252,8 @@ def assess_host(host, ports, do_cve):
         result["cve_matches"] = lookup_nvd_cves(result["technologies"])
     return result
 
-def run_assessment(domain, ports, discover_subdomains=True, do_cve=True):
-    hosts = discover_subdomains(domain) if discover_subdomains else [domain]
+def run_assessment(domain, ports, discover_subdomains_enabled=True, do_cve=True):
+    hosts = discover_subdomains(domain) if discover_subdomains_enabled else [domain]
     # Always include the exact supplied domain.
     hosts = sorted(set(hosts) | {domain})
     report = {
